@@ -115,3 +115,16 @@ B.Tech Computer Science and Engineering
 ---
 
 *Built with Python, Streamlit, Gmail API, and Google Gemini AI.*
+## 📸 Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](dashboard-overview.png)
+
+### Priority Alerts
+![Priority Alerts](priority-alerts.png)
+
+### Application Tracker
+![Application Tracker](application-tracker.png)
+
+### Email Statistics
+![Email Statistics](email-statistics.png)
