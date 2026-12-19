@@ -24,7 +24,7 @@ st.set_page_config(
 )
 
 refresh_count = st_autorefresh(interval=300000, key="mail_refresh")
-st.write("Refresh count:", refresh_count)
+
 if "last_refresh_count" not in st.session_state:
     st.session_state.last_refresh_count = 0
 
