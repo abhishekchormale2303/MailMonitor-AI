@@ -33,6 +33,7 @@ auto_sync = refresh_count > st.session_state.last_refresh_count
 if auto_sync:
     st.session_state.last_refresh_count = refresh_count
 
+create_database()
 create_applications_table()
 
 st.title("📧 MailMonitor AI")

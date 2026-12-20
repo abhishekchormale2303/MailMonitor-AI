@@ -14,6 +14,19 @@ MailMonitor AI is a Python-based application that monitors Gmail for job and int
 - **Search and Filters:** Find emails by company, role, subject, or category.
 - **Automatic Sync:** Refreshes and checks for new emails periodically.
 - **Local Database:** Stores email records and application details using SQLite.
+## 📸 Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](dashboard-overview.png)
+
+### Priority Alerts
+![Priority Alerts](priority-alerts.png)
+
+### Application Tracker
+![Application Tracker](application-tracker.png)
+
+### Email Statistics
+![Email Statistics](email-statistics.png)
 
 ## 🛠️ Technologies Used
 
@@ -38,6 +51,10 @@ MailMonitor-AI/
 ├── test_ai.py
 ├── test_database.py
 ├── test_gmail.py
+├── dashboard-overview.png
+├── priority-alerts.png
+├── application-tracker.png
+├── email-statistics.png
 └── .gitignore
 ```
 
@@ -56,10 +73,16 @@ cd MailMonitor-AI
 python -m venv venv
 ```
 
-Activate it on Windows:
+### Activate the virtual environment
 
-```bash
-venv\Scripts\activate
+**Windows PowerShell:**
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+**Windows Command Prompt (CMD):**
+```cmd
+venv\Scripts\activate.bat
 ```
 
 ### 3. Install dependencies
@@ -73,6 +96,7 @@ python -m pip install -r requirements.txt
 - Create a Google Gemini API key.
 - Enable the Gmail API in Google Cloud Console.
 - Create OAuth 2.0 Desktop App credentials and download the credentials file as `credentials.json`.
+- Place `credentials.json` in the root project folder, alongside `app.py`.
 - Create a `.env` file in the project folder and add:
 
 ```env
@@ -96,6 +120,7 @@ The dashboard will open in your browser.
 - Uses SQLite for local data storage.
 - Email subject and snippet are sent to Gemini for AI classification.
 - API keys and authentication files should remain private.
+- Gmail data and application records are stored locally in the project's SQLite database.
 
 ## 🚀 Future Improvements
 
@@ -115,16 +140,3 @@ B.Tech Computer Science and Engineering
 ---
 
 *Built with Python, Streamlit, Gmail API, and Google Gemini AI.*
-## 📸 Dashboard Screenshots
-
-### Dashboard Overview
-![Dashboard Overview](dashboard-overview.png)
-
-### Priority Alerts
-![Priority Alerts](priority-alerts.png)
-
-### Application Tracker
-![Application Tracker](application-tracker.png)
-
-### Email Statistics
-![Email Statistics](email-statistics.png)
